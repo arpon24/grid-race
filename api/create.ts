@@ -4,17 +4,17 @@ import {
   CODE_ALPHABET,
   CODE_LENGTH,
   createRoomState,
-} from '../shared/game';
+} from '../shared/game.js';
 import {
   getClientIp,
   handleApiError,
   readJsonBody,
   requireMethod,
   sendJson,
-} from './_lib/http';
-import { enforceRateLimit } from './_lib/rate-limit';
-import { createRoomIfAbsent } from './_lib/rooms';
-import { parseName } from './_lib/validation';
+} from './_lib/http.js';
+import { enforceRateLimit } from './_lib/rate-limit.js';
+import { createRoomIfAbsent } from './_lib/rooms.js';
+import { parseName } from './_lib/validation.js';
 
 function generateCode(): string {
   let code = '';

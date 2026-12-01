@@ -1,14 +1,14 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
-import { applyMark, toPublicState } from '../shared/game';
+import { applyMark, toPublicState } from '../shared/game.js';
 import {
   handleApiError,
   readJsonBody,
   requireMethod,
   sendJson,
-} from './_lib/http';
-import { enforceRateLimit } from './_lib/rate-limit';
-import { mutateRoom } from './_lib/rooms';
-import { parseCode, parseIndex, parsePlayerId } from './_lib/validation';
+} from './_lib/http.js';
+import { enforceRateLimit } from './_lib/rate-limit.js';
+import { mutateRoom } from './_lib/rooms.js';
+import { parseCode, parseIndex, parsePlayerId } from './_lib/validation.js';
 
 export default async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
   if (!requireMethod(req, res, 'POST')) {

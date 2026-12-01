@@ -1,15 +1,15 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { randomInt } from 'node:crypto';
-import { requestRematch, toPublicState } from '../shared/game';
+import { requestRematch, toPublicState } from '../shared/game.js';
 import {
   handleApiError,
   readJsonBody,
   requireMethod,
   sendJson,
-} from './_lib/http';
-import { enforceRateLimit } from './_lib/rate-limit';
-import { mutateRoom } from './_lib/rooms';
-import { parseCode, parsePlayerId } from './_lib/validation';
+} from './_lib/http.js';
+import { enforceRateLimit } from './_lib/rate-limit.js';
+import { mutateRoom } from './_lib/rooms.js';
+import { parseCode, parsePlayerId } from './_lib/validation.js';
 
 function secureRandom(): number {
   return randomInt(0, 2 ** 32) / 2 ** 32;

@@ -126,6 +126,8 @@ Never commit `.env.local`. It is already in `.gitignore`.
 
 The application stores each room as a single JSON value and sets a 2-hour expiry. No table or schema setup is needed.
 
+If you provision Redis through the Vercel Upstash integration instead, it sets `KV_REST_API_URL` and `KV_REST_API_TOKEN`. The server accepts either naming scheme, so no extra variables are required.
+
 ### 5. Create the Pusher Channels app
 
 1. Open [dashboard.pusher.com](https://dashboard.pusher.com/) and sign in.
@@ -186,6 +188,8 @@ npm run build
    - `VITE_PUSHER_CLUSTER`
 5. Deploy. If you add or change an environment variable later, redeploy so the client build receives the new `VITE_*` values.
 
+If you add the Upstash integration from the Vercel Marketplace, it sets `KV_REST_API_URL` and `KV_REST_API_TOKEN` automatically. The server accepts those names as well, so you can skip the two `UPSTASH_*` variables in that case.
+
 No code changes are needed beyond adding the environment variables. `vercel.json` keeps direct page loads working while leaving `/api/*` routes untouched.
 
 ## Environment variables
@@ -194,6 +198,8 @@ No code changes are needed beyond adding the environment variables. `vercel.json
 | --- | --- | --- |
 | `UPSTASH_REDIS_REST_URL` | Server only | Upstash Redis REST endpoint |
 | `UPSTASH_REDIS_REST_TOKEN` | Server only | Upstash Redis REST token |
+| `KV_REST_API_URL` | Server only | Alternative endpoint name set by the Vercel Upstash integration |
+| `KV_REST_API_TOKEN` | Server only | Alternative token name set by the Vercel Upstash integration |
 | `PUSHER_APP_ID` | Server only | Pusher application ID |
 | `PUSHER_KEY` | Server only | Pusher key used by the publisher |
 | `PUSHER_SECRET` | Server only | Pusher secret used by the publisher |

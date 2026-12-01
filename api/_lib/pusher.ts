@@ -1,5 +1,5 @@
 import Pusher from 'pusher';
-import type { PublicState } from '../../shared/game';
+import type { PublicState } from '../../shared/game.js';
 
 let client: Pusher | null | undefined;
 

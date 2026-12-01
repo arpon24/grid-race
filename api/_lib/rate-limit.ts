@@ -1,6 +1,6 @@
 import { Ratelimit, type Duration } from '@upstash/ratelimit';
-import { ApiError } from './http';
-import { redis } from './redis';
+import { ApiError } from './http.js';
+import { redis } from './redis.js';
 
 type LimitName = 'create' | 'join' | 'state' | 'mark' | 'rematch' | 'leave';
 

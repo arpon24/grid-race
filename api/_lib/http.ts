@@ -1,5 +1,5 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
-import { GameError, type GameErrorCode } from '../../shared/game';
+import { GameError, type GameErrorCode } from '../../shared/game.js';
 
 export class ApiError extends Error {
   readonly status: number;

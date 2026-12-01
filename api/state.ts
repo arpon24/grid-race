@@ -4,10 +4,10 @@ import {
   requireMethod,
   sendJson,
   singleQueryValue,
-} from './_lib/http';
-import { enforceRateLimit } from './_lib/rate-limit';
-import { getRoomForPlayer } from './_lib/rooms';
-import { parseCode, parsePlayerId } from './_lib/validation';
+} from './_lib/http.js';
+import { enforceRateLimit } from './_lib/rate-limit.js';
+import { getRoomForPlayer } from './_lib/rooms.js';
+import { parseCode, parsePlayerId } from './_lib/validation.js';
 
 export default async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
   if (!requireMethod(req, res, 'GET')) {

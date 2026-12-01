@@ -2,6 +2,7 @@
   "name": "grid-race",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "A live two-player race to fill a 10 by 10 paper grid.",
   "engines": {
     "node": ">=20"

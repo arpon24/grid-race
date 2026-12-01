@@ -1,16 +1,16 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { randomInt, randomUUID } from 'node:crypto';
-import { joinRoom } from '../shared/game';
+import { joinRoom } from '../shared/game.js';
 import {
   getClientIp,
   handleApiError,
   readJsonBody,
   requireMethod,
   sendJson,
-} from './_lib/http';
-import { enforceRateLimit } from './_lib/rate-limit';
-import { mutateRoom } from './_lib/rooms';
-import { parseCode, parseName } from './_lib/validation';
+} from './_lib/http.js';
+import { enforceRateLimit } from './_lib/rate-limit.js';
+import { mutateRoom } from './_lib/rooms.js';
+import { parseCode, parseName } from './_lib/validation.js';
 
 function secureRandom(): number {
   return randomInt(0, 2 ** 32) / 2 ** 32;

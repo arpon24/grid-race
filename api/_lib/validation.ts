@@ -1,5 +1,5 @@
-import { CODE_LENGTH, MAX_NAME_LENGTH, VALID_CODE_PATTERN } from '../../shared/game';
-import { ApiError } from './http';
+import { CODE_LENGTH, MAX_NAME_LENGTH, VALID_CODE_PATTERN } from '../../shared/game.js';
+import { ApiError } from './http.js';
 
 const UUID_PATTERN =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;

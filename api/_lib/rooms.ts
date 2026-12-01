@@ -7,10 +7,10 @@ import {
   toPublicState,
   type PublicState,
   type RoomState,
-} from '../../shared/game';
-import { ApiError } from './http';
-import { publishPublicState } from './pusher';
-import { redis } from './redis';
+} from '../../shared/game.js';
+import { ApiError } from './http.js';
+import { publishPublicState } from './pusher.js';
+import { redis } from './redis.js';
 
 const MAX_MUTATION_ATTEMPTS = 10;
 
